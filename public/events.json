@@ -1,478 +1,113 @@
 {
   "events": [
     {
-      "description": "滅火器高雄巨蛋演唱會。",
-      "title": "ON FIRE DAY 滅火器演唱會",
-      "sessions": [
-        {
-          "location": "高雄巨蛋",
-          "date": [
-            "2026/11/28",
-            "2026/11/29"
-          ],
-          "url": "https://kktix.com/events/476bcfdb"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://kktix.com/events/476bcfdb",
-      "source": "KKTIX"
-    },
-    {
-      "description": "翁倩玉出道60週年演唱會。",
-      "title": "翁倩玉 陽光般的60週年演唱會-時間之歌",
-      "sessions": [
-        {
-          "location": "未知",
-          "date": [
-            "2026/11/28"
-          ],
-          "url": "https://ticket.com.tw"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://ticket.com.tw/application/UTK01/UTK0101_06.aspx?TYPE=1&CATEGORY=205",
-      "source": "年代"
-    },
-    {
-      "description": "華山聖誕村活動。",
-      "title": "2026華山聖誕村：好事再發生",
+      "description": "華山1914園區年度節慶企劃，包含聖誕樹裝置與聖誕市集。",
+      "title": "2026 華山聖誕村",
       "sessions": [
         {
           "location": "華山文創園區",
           "date": [
-            "2026/11/28",
+            "2026/12/05",
             "2027/01/03"
           ],
           "url": "https://www.huashan1914.com/news/2026%E8%8F%AF%E5%B1%B1%E8%81%96%E8%AA%95%E6%9D%91"
         }
       ],
       "category": "生活休閒",
+      "tags": [
+        "聖誕",
+        "市集"
+      ],
       "url": "https://www.huashan1914.com/news/2026%E8%8F%AF%E5%B1%B1%E8%81%96%E8%AA%95%E6%9D%91",
       "source": "華山文創園區"
     },
     {
-      "description": "林淑容世界巡迴演唱會台中場。",
-      "title": "林淑容【您的經典．我的歌】世界巡迴演唱會",
-      "sessions": [
-        {
-          "location": "台中中興大學惠蓀堂",
-          "date": [
-            "2026/12/05"
-          ],
-          "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1DL4DZ2"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1DL4DZ2",
-      "source": "年代"
-    },
-    {
-      "description": "AKINO GENESIS 台北演唱會。",
-      "title": "AKINO GENESIS 台北個人演唱會 “新時代開啟.”",
-      "sessions": [
-        {
-          "location": "未知",
-          "date": [
-            "2026/12/12"
-          ],
-          "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HK62YI"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1HK62YI",
-      "source": "年代"
-    },
-    {
-      "description": "田馥甄台北小巨蛋演唱會。",
-      "title": "田馥甄要去什麼地方演唱會",
-      "sessions": [
-        {
-          "location": "台北小巨蛋",
-          "date": [
-            "2026/12/12"
-          ],
-          "url": "https://ticketplus.com.tw/activity/af2bd66d8fe65d78963cbb5bdc85771c"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://ticketplus.com.tw/activity/af2bd66d8fe65d78963cbb5bdc85771c",
-      "source": "遠大"
-    },
-    {
-      "description": "May'n 2026 巡演。",
-      "title": "May'n All Requests Live Tour 2026「平假名夯果醬」",
-      "sessions": [
-        {
-          "location": "LIVE WAREHOUSE",
-          "date": [
-            "2026/12/12"
-          ],
-          "url": "https://ticketplus.com.tw/activity/3b2c627140861eaaca5e6cde9e86c8b8"
-        },
-        {
-          "location": "CLAPPER STUDIO",
-          "date": [
-            "2026/12/13"
-          ],
-          "url": "https://ticketplus.com.tw/activity/3b2c627140861eaaca5e6cde9e86c8b8"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://ticketplus.com.tw/activity/3b2c627140861eaaca5e6cde9e86c8b8",
-      "source": "遠大"
-    },
-    {
-      "description": "蘋果女孩 2026 台北演唱會。",
-      "title": "蘋果女孩 LIVE in Taiwan",
-      "sessions": [
-        {
-          "location": "偶遇Encounter",
-          "date": [
-            "2026/12/13"
-          ],
-          "url": "https://kktix.com/events/ringomusume261213"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://kktix.com/events/ringomusume261213",
-      "source": "KKTIX"
-    },
-    {
-      "description": "LEO IEIRI Billboard Live 台北演唱會。",
-      "title": "LEO IEIRI Billboard Live in Taipei",
-      "sessions": [
-        {
-          "location": "BILLBOARD LIVE TAIPEI",
-          "date": [
-            "2026/12/13"
-          ],
-          "url": "https://www.billboardlivetaipei.tw/events/leoieiri2026"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://www.billboardlivetaipei.tw/events/leoieiri2026",
-      "source": "BILLBOARD LIVE TAIPEI"
-    },
-    {
-      "description": "go!go!vanillas 台北演唱會延期公演。",
-      "title": "go!go!vanillas Asia Tour 2026",
-      "sessions": [
-        {
-          "location": "The Wall Live House",
-          "date": [
-            "2026/12/14"
-          ],
-          "url": "https://kktix.com/events/uhdry"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://kktix.com/events/uhdry",
-      "source": "KKTIX"
-    },
-    {
-      "description": "APMOZART 2026 台北巡演。",
-      "title": "APMOZART 巡演",
-      "sessions": [
-        {
-          "location": "台北",
-          "date": [
-            "2026/12/20"
-          ],
-          "url": "https://kktix.com/events/2026apmozarttaipei"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://kktix.com/events/2026apmozarttaipei",
-      "source": "KKTIX"
-    },
-    {
-      "description": "高雄市音樂館弦樂音樂會。",
-      "title": "弦．深語",
-      "sessions": [
-        {
-          "location": "高雄市音樂館",
-          "date": [
-            "2026/12/20"
-          ],
-          "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOFDIW"
-        }
-      ],
-      "category": "表演藝術",
-      "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOFDIW",
-      "source": "年代"
-    },
-    {
-      "description": "奈良美智攝影展。",
-      "title": "奈良美智攝影展―繞遠路的風景",
+      "description": "戶外數位櫥窗播映 Botto 作品，探索 AI 藝術家與人的互動。",
+      "title": "藝術家正在輸入⋯⋯ AI藝術展",
       "sessions": [
         {
           "location": "華山文創園區",
           "date": [
-            "2026/12/20",
+            "2026/12/05",
             "2027/01/25"
           ],
-          "url": "https://www.huashan1914.com/exhibition/event-AllWithintheDetour%E7%B9%9E%E9%81%A0%E8%B7%AF%E7%9A%84%E9%A2%A8%E6%99%AF%E5%8F%B0%E7%81%A3%E5%8C%97%E6%B5%B7%E9%81%93%E5%BA%AB%E9%A0%81%E5%B3%B6%E5%A5%88%E8%89%AF%E7%BE%8E%E6%99%BA%E6%94%9D%E5%BD%B1%E5%B1%95"
+          "url": "https://www.huashan1914.com/exhibition/%E8%97%9D%E8%A1%93%E5%AE%B6%E6%AD%A3%E5%9C%A8%E8%BC%B8%E5%85%A5%E2%8B%AF"
         }
       ],
       "category": "展覽",
-      "url": "https://www.huashan1914.com/exhibition/event-AllWithintheDetour%E7%B9%9E%E9%81%A0%E8%B7%AF%E7%9A%84%E9%A2%A8%E6%99%AF%E5%8F%B0%E7%81%A3%E5%8C%97%E6%B5%B7%E9%81%93%E5%BA%AB%E9%A0%81%E5%B3%B6%E5%A5%88%E8%89%AF%E7%BE%8E%E6%99%BA%E6%94%9D%E5%BD%B1%E5%B1%95",
+      "tags": [
+        "科技藝術",
+        "AI"
+      ],
+      "url": "https://www.huashan1914.com/exhibition/%E8%97%9D%E8%A1%93%E5%AE%B6%E6%AD%A3%E5%9C%A8%E8%BC%B8%E5%85%A5%E2%8B%AF",
       "source": "華山文創園區"
     },
     {
-      "description": "黃詩雅小提琴獨奏會。",
-      "title": "黃詩雅小提琴獨奏會《走向光明》",
+      "description": "QWER 第二次世界巡迴演唱會香港站。",
+      "title": "QWER [ROCKATION: ROCKET LAUNCH!!] 巡迴演唱會",
       "sessions": [
         {
-          "location": "衛武營國家藝術文化中心-表演廳",
-          "date": [
-            "2026/12/24"
-          ],
-          "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1E0CIOY"
-        }
-      ],
-      "category": "表演藝術",
-      "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1E0CIOY",
-      "source": "年代"
-    },
-    {
-      "description": "幾米25週年沉浸互動展。",
-      "title": "《與幾米頭碰頭》全境式沉浸互動展",
-      "sessions": [
-        {
-          "location": "華山文創園區",
-          "date": [
-            "2026/12/24",
-            "2027/02/14"
-          ],
-          "url": "https://www.huashan1914.com/exhibition/%E5%B9%BE%E7%B1%B325%E9%80%B1%E5%B9%B4%E6%B4%BB%E5%8B%95%EF%BC%81%E3%80%8A%E5%B9%BE%E7%B1%B3%E5%BF%AB%E9%96%83%E5%BA%97%E3%80%8B%E3%80%81%E3%80%8A%E8%88%87%E5%B9%BE%E7%B1%B3%E9%A0%AD%E7%A2%B0%E9%A0%AD%E3%80%8B%E5%85%A8%E5%A2%83%E5%BC%8F%E6%B2%89%E6%B5%B8%E4%BA%92%E5%8B%95%E5%B1%95%E8%8F%AF%E5%B1%B1%E7%99%BB%E5%A0%B4"
-        }
-      ],
-      "category": "展覽",
-      "url": "https://www.huashan1914.com/exhibition/%E5%B9%BE%E7%B1%B325%E9%80%B1%E5%B9%B4%E6%B4%BB%E5%8B%95%EF%BC%81%E3%80%8A%E5%B9%BE%E7%B1%B3%E5%BF%AB%E9%96%83%E5%BA%97%E3%80%8B%E3%80%81%E3%80%8A%E8%88%87%E5%B9%BE%E7%B1%B3%E9%A0%AD%E7%A2%B0%E9%A0%AD%E3%80%8B%E5%85%A8%E5%A2%83%E5%BC%8F%E6%B2%89%E6%B5%B8%E4%BA%92%E5%8B%95%E5%B1%95%E8%8F%AF%E5%B1%B1%E7%99%BB%E5%A0%B4",
-      "source": "華山文創園區"
-    },
-    {
-      "description": "YESUNG 10週年巡迴演唱會台北場。",
-      "title": "YESUNG 10TH ANNIVERSARY TOUR – ABOUT THE THINGS WE CALLED ORDINARY",
-      "sessions": [
-        {
-          "location": "台北",
-          "date": [
-            "2026/12/25",
-            "2026/12/26"
-          ],
-          "url": "https://kktix.com/events/ef5s9gh"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://kktix.com/events/ef5s9gh",
-      "source": "KKTIX"
-    },
-    {
-      "description": "諏訪ななか台北見面會與迷你演唱會。",
-      "title": "諏訪ななかFan Meeting & Mini Live in Taipei",
-      "sessions": [
-        {
-          "location": "MOONDOG Taipei",
-          "date": [
-            "2026/12/25"
-          ],
-          "url": "https://ticketplus.com.tw/activity/90e38a4ec114145802d43a5acaff7e8a"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://ticketplus.com.tw/activity/90e38a4ec114145802d43a5acaff7e8a",
-      "source": "遠大"
-    },
-    {
-      "description": "蔡義德聲聲不息演唱會。",
-      "title": "蔡義德【聲聲不息】演唱會",
-      "sessions": [
-        {
-          "location": "台中中興大學惠蓀堂",
-          "date": [
-            "2026/12/26",
-            "2026/12/27"
-          ],
-          "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1ATPSBQ"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1ATPSBQ",
-      "source": "年代"
-    },
-    {
-      "description": "PARK JINYOUNG 台北演唱會。",
-      "title": "PARK JINYOUNG 1ST CONCERT TOUR [CODE#] in TAIPEI",
-      "sessions": [
-        {
-          "location": "TICC台北國際會議中心",
-          "date": [
-            "2026/12/26"
-          ],
-          "url": "https://ticketplus.com.tw/activity/90723a46b63520d4adb41017e9b7a21e"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://ticketplus.com.tw/activity/90723a46b63520d4adb41017e9b7a21e",
-      "source": "遠大"
-    },
-    {
-      "description": "淺堤音樂廳巡迴演唱會。",
-      "title": "淺堤《沈默的鉅作》空間敘事三部曲Part 2. 劇作｜音樂廳巡迴",
-      "sessions": [
-        {
-          "location": "台北表演藝術中心球劇場",
-          "date": [
-            "2026/12/26"
-          ],
-          "url": "https://www.indievox.com/activity/detail/27_iv04272a6"
-        },
-        {
-          "location": "高雄文化中心至善廳",
-          "date": [
-            "2027/01/09"
-          ],
-          "url": "https://www.indievox.com/activity/detail/27_iv04272a6"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://www.indievox.com/activity/detail/27_iv04272a6",
-      "source": "iNDIEVOX"
-    },
-    {
-      "description": "Billboard Live TAIPEI 跨年盛典。",
-      "title": "BILLBOARD COUNTDOWN 2027 跨年盛典",
-      "sessions": [
-        {
-          "location": "BILLBOARD LIVE TAIPEI",
-          "date": [
-            "2026/12/31"
-          ],
-          "url": "https://www.billboardlivetaipei.tw/tw/countdown-2027"
-        }
-      ],
-      "category": "生活休閒",
-      "url": "https://www.billboardlivetaipei.tw/tw/countdown-2027",
-      "source": "BILLBOARD LIVE TAIPEI"
-    },
-    {
-      "description": "MAHIRU Zepp New Taipei 演唱會。",
-      "title": "MAHIRU ONE-MAN LIVE 2027",
-      "sessions": [
-        {
-          "location": "Zepp New Taipei",
-          "date": [
-            "2027/01/01"
-          ],
-          "url": "https://ticketplus.com.tw/activity/2f6431aac30afb722f615b9b95aabb0e"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://ticketplus.com.tw/activity/2f6431aac30afb722f615b9b95aabb0e",
-      "source": "遠大"
-    },
-    {
-      "description": "MINHO 台北演唱會。",
-      "title": "MINHO CONCERT <MEAN : of feral> in TAIPEI",
-      "sessions": [
-        {
-          "location": "國立臺灣大學綜合體育館",
+          "location": "亞洲國際博覽館 10號展館",
           "date": [
             "2027/01/02"
           ],
-          "url": "https://ticketplus.com.tw/activity/6176f2e7ff09269e51eb55044ce516e1"
+          "url": "https://kktix.com/events/qwer-hk-2027"
         }
       ],
       "category": "演唱會",
-      "url": "https://ticketplus.com.tw/activity/6176f2e7ff09269e51eb55044ce516e1",
-      "source": "遠大"
+      "tags": [
+        "韓團",
+        "演唱會"
+      ],
+      "url": "https://kktix.com/events/qwer-hk-2027",
+      "source": "KKTIX"
     },
     {
-      "description": "陽帆個人演唱會。",
-      "title": "陽帆《堅持再堅持》演唱會",
+      "description": "巫啟賢40周年金曲世界巡迴演唱會高雄場。",
+      "title": "巫啟賢 [ALL THE BEST] 40周年金曲世界巡迴演唱會",
       "sessions": [
         {
-          "location": "未知",
+          "location": "高雄流行音樂中心 海音館",
           "date": [
             "2027/01/09"
           ],
-          "url": "https://ticket.com.tw"
+          "url": "https://kktix.com/events/51b02629"
         }
       ],
       "category": "演唱會",
-      "url": "https://ticket.com.tw",
-      "source": "年代"
-    },
-    {
-      "description": "YOASOBI 臺北大巨蛋演唱會。",
-      "title": "YOASOBI ASIA 10-CITY DOME & STADIUM TOUR 2026-2027 超惑星“SUPER PLANET”",
-      "sessions": [
-        {
-          "location": "臺北大巨蛋",
-          "date": [
-            "2027/01/09",
-            "2027/01/10"
-          ],
-          "url": "https://ticketplus.com.tw/activity/c3dc337da337c035c92bb65268f10986"
-        }
+      "tags": [
+        "金曲",
+        "演唱會"
       ],
-      "category": "演唱會",
-      "url": "https://ticketplus.com.tw/activity/c3dc337da337c035c92bb65268f10986",
-      "source": "遠大"
+      "url": "https://kktix.com/events/51b02629",
+      "source": "KKTIX"
     },
     {
-      "description": "戴曉君 Sauljaljui《尋∞走》巡演。",
-      "title": "戴曉君Sauljaljui《尋∞走》VAIVAIK",
+      "description": "日本另類搖滾代表MONO NO AWARE 2027台灣專場。",
+      "title": "MONO NO AWARE [PASSION TOUR] 巡迴演唱會",
       "sessions": [
         {
-          "location": "Legacy Taipei",
-          "date": [
-            "2027/01/09"
-          ],
-          "url": "https://www.indievox.com/activity/detail/27_iv04283e7"
-        },
-        {
-          "location": "Legacy Taichung",
-          "date": [
-            "2027/01/23"
-          ],
-          "url": "https://www.indievox.com/partner/search/Legacy%20Taichung"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://www.indievox.com/activity/detail/27_iv04283e7",
-      "source": "iNDIEVOX"
-    },
-    {
-      "description": "岑寧兒與張貝芝巡演。",
-      "title": "Legacy Presents【2026都市女聲】岑寧兒 ＆ 張貝芝 《between you and me…》小巡演",
-      "sessions": [
-        {
-          "location": "Legacy Taipei",
+          "location": "The Wall",
           "date": [
             "2027/01/15"
           ],
-          "url": "https://www.indievox.com/activity/detail/27_iv04316cf"
-        },
-        {
-          "location": "Legacy Taichung",
-          "date": [
-            "2027/01/16"
-          ],
-          "url": "https://www.indievox.com/partner/search/Legacy%20Taichung"
+          "url": "https://kktix.com/events/mononoaware2027"
         }
       ],
       "category": "演唱會",
-      "url": "https://www.indievox.com/activity/detail/27_iv04316cf",
-      "source": "iNDIEVOX"
+      "tags": [
+        "搖滾",
+        "演唱會"
+      ],
+      "url": "https://kktix.com/events/mononoaware2027",
+      "source": "KKTIX"
     },
     {
-      "description": "草蜢經典演唱會，重現音樂魅力。",
+      "description": "草蜢與歌迷相約台北小巨蛋，重返青春現場，演唱出道多年經典曲目。",
       "title": "草蜢 [THREE IN LOVE] 演唱會",
       "sessions": [
         {
-          "location": "未知",
+          "location": "台北小巨蛋",
           "date": [
             "2027/01/16",
             "2027/01/17"
@@ -481,128 +116,71 @@
         }
       ],
       "category": "演唱會",
+      "tags": [
+        "經典",
+        "演唱會"
+      ],
       "url": "https://kktix.com/events/2b4874b0",
       "source": "KKTIX"
     },
     {
-      "description": "佳諭單口喜劇專場，探討婚姻主題。",
-      "title": "佳諭單口喜劇專場《Get 婚》",
+      "description": "Riria. 2027年台北專場演出。",
+      "title": "Riria. [OFF TIME] 台北演唱會",
       "sessions": [
         {
-          "location": "台北",
+          "location": "Zepp New Taipei",
           "date": [
-            "2027/01/23"
+            "2027/01/17"
           ],
-          "url": "https://kktix.com/events/get20261024"
+          "url": "https://kktix.com/events/riria2027"
         }
       ],
-      "category": "表演藝術",
+      "category": "演唱會",
       "tags": [
-        "脫口秀"
+        "演唱會"
       ],
-      "url": "https://kktix.com/events/get20261024",
+      "url": "https://kktix.com/events/riria2027",
       "source": "KKTIX"
     },
     {
-      "description": "MYTH & ROID 台北專場演唱會。",
-      "title": "MYTH & ROID Tour “I know your fire”",
+      "description": "創作人黃格雷2027首次巡迴專場，捕捉季節感的音樂饗宴。",
+      "title": "黃格雷 [格雷季節] 巡迴演出",
       "sessions": [
         {
-          "location": "CLAPPER STUDIO",
-          "date": [
-            "2027/01/23"
-          ],
-          "url": "https://ticketplus.com.tw/activity/03627ec8454b37cf8fc712b763261a47"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://ticketplus.com.tw/activity/03627ec8454b37cf8fc712b763261a47",
-      "source": "遠大"
-    },
-    {
-      "description": "Haezee黃瑋昕演唱會。",
-      "title": "Legacy Presents【2026都市女聲】Haezee黃瑋昕《SOFT CHAOS 失序是種浪漫》",
-      "sessions": [
-        {
-          "location": "Legacy Taipei",
-          "date": [
-            "2027/01/29"
-          ],
-          "url": "https://www.indievox.com/activity/detail/27_iv04329a5"
-        },
-        {
-          "location": "Legacy Taichung",
+          "location": "Corner House角落文創展演空間",
           "date": [
             "2027/01/31"
           ],
-          "url": "https://www.indievox.com/partner/search/Legacy%20Taichung"
+          "url": "https://kktix.com/events/gregtaipei"
         }
       ],
       "category": "演唱會",
-      "url": "https://www.indievox.com/activity/detail/27_iv04329a5",
-      "source": "iNDIEVOX"
+      "tags": [
+        "專場",
+        "創作歌手"
+      ],
+      "url": "https://kktix.com/events/gregtaipei",
+      "source": "KKTIX"
     },
     {
-      "description": "Novelbright 台北專場演唱會。",
-      "title": "Novelbright ASIA TOUR ~PYRAMID~ IN TAIPEI",
+      "description": "藍井艾露世界巡迴演唱會台北場，帶來經典歌曲與精彩舞台。",
+      "title": "藍井艾露 [UNBOUND] 巡迴演唱會",
       "sessions": [
         {
-          "location": "New Taipei City Exhibition Hall",
+          "location": "Zepp New Taipei",
           "date": [
             "2027/02/13"
           ],
-          "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P19QK265"
+          "url": "https://kktix.com/events/2ccbe1ee"
         }
       ],
       "category": "演唱會",
-      "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P19QK265",
-      "source": "年代"
-    },
-    {
-      "description": "Moi dix Mois 台北演唱會。",
-      "title": "Moi dix Mois Live in Taipei 2026 with Kaya",
-      "sessions": [
-        {
-          "location": "THE WALL",
-          "date": [
-            "2027/02/28"
-          ],
-          "url": "https://ticketplus.com.tw/activity/dd245f0210985ec16a62e87212366b38"
-        }
+      "tags": [
+        "J-Pop",
+        "演唱會"
       ],
-      "category": "演唱會",
-      "url": "https://ticketplus.com.tw/activity/dd245f0210985ec16a62e87212366b38",
-      "source": "遠大"
-    },
-    {
-      "description": "沈文程國際沈文程日演唱會。",
-      "title": "2026年國際沈文程日-小琉球情歌演唱會",
-      "sessions": [
-        {
-          "location": "臺東縣立體育館",
-          "date": [
-            "2027/03/20"
-          ],
-          "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P0WAULDW"
-        },
-        {
-          "location": "台中中興大學惠蓀堂",
-          "date": [
-            "2027/05/08"
-          ],
-          "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P0WAULDW"
-        },
-        {
-          "location": "台北國際會議中心大會堂",
-          "date": [
-            "2027/06/26"
-          ],
-          "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P0WAULDW"
-        }
-      ],
-      "category": "演唱會",
-      "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P0WAULDW",
-      "source": "年代"
+      "url": "https://kktix.com/events/2ccbe1ee",
+      "source": "KKTIX"
     }
   ]
 }
